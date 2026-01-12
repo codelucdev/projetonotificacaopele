@@ -63,7 +63,7 @@
             const numeroNotifi = document.getElementById('numeroNotifi');
 
             // Gerar automaticamente o número da notificação
-            fetch('https://script.google.com/macros/s/AKfycbywID_16Rvtf84QCl9-wJ9DaXp6pK3AJRC2LE-X-r5yG2zakAXi_qgz0D_fM78UNw/exec?action=getNotificationNumber')
+            fetch('https://script.google.com/macros/s/AKfycbyyNzbv0ClkHSrM79tMxYhHIx50Z4RdpKFFPwgAfC-EHexYr2wKw1APtz0xIsFImvs/exec?action=getNotificationNumber')
                 .then(response => response.json())
                 .then(data => {
                     if (data && data.numero_notificacao) {
@@ -153,7 +153,7 @@
                         jsPDF: { unit: 'pt', format: 'a4', orientation: 'portrait' }
                     }).save().then(() => {
                         // Enviar número da notificação para o servidor
-                        fetch('https://script.google.com/macros/s/AKfycbywID_16Rvtf84QCl9-wJ9DaXp6pK3AJRC2LE-X-r5yG2zakAXi_qgz0D_fM78UNw/exec', {
+                        fetch('https://script.google.com/macros/s/AKfycbyyNzbv0ClkHSrM79tMxYhHIx50Z4RdpKFFPwgAfC-EHexYr2wKw1APtz0xIsFImvs/exec', {
                             method: 'POST',
                             body: new URLSearchParams({ numeroNotifi: numeroNotifi })
                         })
@@ -182,5 +182,6 @@
     </script>
 </body>
 </html>
+
 
 
